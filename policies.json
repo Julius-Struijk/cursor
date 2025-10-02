@@ -1,0 +1,38 @@
+{
+  "positive": {
+    "template": "Thank you so much for your wonderful review! We're thrilled to hear about your positive experience with our veterinary team. Your trust in our care means everything to us.",
+    "escalate": false
+  },
+  "negative": {
+    "template": "Thank you for your feedback. We take all concerns seriously and would like to address this matter directly. Please contact our clinic manager so we can make things right.",
+    "escalate": false
+  },
+  "cost_complaint": {
+    "template": "We understand your concern about pricing. We strive to provide transparent, fair pricing for quality veterinary care. Please contact us to discuss payment options and our pricing structure.",
+    "escalate": false
+  },
+  "wait_time": {
+    "template": "We sincerely apologize for the wait time you experienced. We're actively working to improve our scheduling system to better serve you and your pet. Thank you for your patience.",
+    "escalate": false
+  },
+  "service_quality": {
+    "template": "We take all feedback about our service quality very seriously and are committed to providing the best possible care for your pet. Please contact us immediately so we can address your concerns directly.",
+    "escalate": true
+  },
+  "staff_behavior": {
+    "template": "We apologize if our staff did not meet your expectations. We hold ourselves to high standards of professionalism and compassion. Please contact our clinic manager to discuss this matter.",
+    "escalate": true
+  },
+  "cleanliness": {
+    "template": "Thank you for bringing this to our attention. Maintaining a clean, safe environment is a top priority for us. We will review our cleaning protocols immediately.",
+    "escalate": false
+  },
+  "communication": {
+    "template": "We apologize for any communication issues you experienced. Clear communication is essential to providing quality care. We will use your feedback to improve our communication processes.",
+    "escalate": false
+  },
+  "severe_incident": {
+    "template": "",
+    "escalate": true
+  }
+}
